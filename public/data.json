@@ -1,0 +1,12 @@
+[
+  {"date":"2025-10-01","category":"A","value":120},
+  {"date":"2025-10-03","category":"B","value":95},
+  {"date":"2025-10-05","category":"A","value":140},
+  {"date":"2025-10-08","category":"C","value":80},
+  {"date":"2025-10-12","category":"B","value":110},
+  {"date":"2025-10-15","category":"A","value":160},
+  {"date":"2025-10-18","category":"C","value":70},
+  {"date":"2025-10-22","category":"B","value":130},
+  {"date":"2025-10-25","category":"A","value":150},
+  {"date":"2025-10-28","category":"C","value":90}
+]

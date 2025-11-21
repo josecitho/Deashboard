@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard sencillo - estático</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header class="dash-header">
+      <h1>Dashboard sencillo (build estático)</h1>
+      <p class="subtitle">Versión estática lista para Netlify</p>
+    </header>
+
+    <main class="container">
+      <section class="cards">
+        <div class="card">
+          <div class="card-title">Registros</div>
+          <div class="card-value" id="total">--</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Valor medio</div>
+          <div class="card-value" id="avg">--</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Último valor</div>
+          <div class="card-value" id="last">--</div>
+        </div>
+      </section>
+
+      <section class="chart-panel">
+        <canvas id="chart" height="140"></canvas>
+      </section>
+
+      <section class="table-panel">
+        <h2>Registros</h2>
+        <table>
+          <thead><tr><th>Fecha</th><th>Categoría</th><th>Valor</th></tr></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="foot">Deploy: arrastra la carpeta <code>dist</code> a Netlify o conéctala a un repo.</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
